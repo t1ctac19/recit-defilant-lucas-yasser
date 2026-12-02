@@ -56,6 +56,19 @@ j'ai fais les trois boss de elden ring et je leur ai appliqué un style avec l'i
 ## 3e Entrée
 
 ### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+j'ai fais mes animations pour chaque chapitre
+### 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+les paralaxes ne fonctionnait pas au début 
+### 3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+comment faire du gsap
+### 4. Quelle est ma prochaine étape concrète?
+faire le json et la navigation
+### 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+j'ai fait des image pour le chapitre 3 
+
+## 4e Entrée
+
+### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 j'ai fais mes animation, une partie du json et la navigation
 ### 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
 le json était assez compliqué j'ai eu de la difficulté a comprendre
