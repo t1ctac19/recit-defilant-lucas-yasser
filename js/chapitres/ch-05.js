@@ -46,11 +46,11 @@ export function createMedia(chapitre) {
   // Un bloc pour chaque boss du JSON
   const boss = chapitre.boss
     .map(
-      (b) => `
-      <div id="${b.id}">
-        <p class="ch5-illustration-titre">${b.nom}</p>
-        <img src="${b.image}" alt="${b.nom}" class="ch5-image-front" />
-        <p class="ch5-paragraphe">${b.texte}</p>
+      (mechant) => `
+      <div id="${mechant.id}">
+        <p class="ch5-illustration-titre">${mechant.nom}</p>
+        <img src="${mechant.image}" alt="${mechant.nom}" class="ch5-image-front" />
+        <p class="ch5-paragraphe">${mechant.texte}</p>
       </div>`
     )
     .join("");
