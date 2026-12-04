@@ -87,10 +87,10 @@ export function createMedia(chapitre) {
       <h2 class="ch3-titre">${chapitre.titre}</h2> 
     </div>
     <div class="parallax_ch3">
-      <img id="sky_ch3" class="calque--ciel-1" ${image("ciel")}>
-      <img id="hill_ch3" class="calque proche calque--hill-3" ${image("colline")}>
-      <img id="rock_ch3" class="calque devant calque--rock-3" ${image("roches")}>
-      <img id="perso_ch3" class="calque premier-plan calque--character-1" ${image("personnage")}>
+      <img alt="ciel" id="sky_ch3" class="calque--ciel-1" ${image("ciel")}>
+      <img alt="colline" id="hill_ch3" class="calque proche calque--hill-3" ${image("colline")}>
+      <img alt="roche" id="rock_ch3" class="calque devant calque--rock-3" ${image("roches")}>
+      <img alt="personnage" id="perso_ch3" class="calque premier-plan calque--character-1" ${image("personnage")}>
       <div class="ch3-texte">
         <p class="ch3-paragraphe">${chapitre.textes[0]}</p>
       </div>
