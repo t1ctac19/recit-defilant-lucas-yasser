@@ -22,12 +22,12 @@ export function createMedia(chapitre) {
       <h2 class="ch1-titre">${chapitre.titre}</h2>
     </div>
     <div class="parallax_ch1">
-      <img id="sky" class="calque--ciel-1" ${image("ciel")}>
-      <img id="tree" class="calque loin calque--arbre-1" ${image("arbre")}>
-      <img id="ruins" class="calque milieu calque--ruin-1" ${image("ruines")}>
-      <img id="hill" class="calque proche calque--hill-1" ${image("colline")}>
-      <img id="rock" class="calque devant calque--rock-1" ${image("roches")}>
-      <img id="character" class="calque premier-plan calque--character-1" ${image("personnage")}>
+      <img alt="ciel" id="sky" class="calque--ciel-1" ${image("ciel")}>
+      <img alt="arbre" id="tree" class="calque loin calque--arbre-1" ${image("arbre")}>
+      <img alt="ruine" id="ruins" class="calque milieu calque--ruin-1" ${image("ruines")}>
+      <img alt="colline" id="hill" class="calque proche calque--hill-1" ${image("colline")}>
+      <img alt="roche" id="rock" class="calque devant calque--rock-1" ${image("roches")}>
+      <img alt="personnage" id="character" class="calque premier-plan calque--character-1" ${image("personnage")}>
     </div>`;
 }
 
