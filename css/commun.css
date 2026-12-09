@@ -25,6 +25,7 @@
   font-weight: 700;
   color: var(--or-fonce);
 }
+
 /* ----- Barre de progression de la page ----- */
 #barre-progression {
   position: fixed;
