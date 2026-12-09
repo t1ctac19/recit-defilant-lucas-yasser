@@ -1,13 +1,12 @@
 #chapitre6 {
   min-height: 100vh;
-  padding: 6rem 1.5rem;
+  padding: 5rem 1.5rem 3rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2rem;
+  gap: 1.5rem;
   text-align: center;
-
 }
 
 .ch6-titre {
@@ -22,12 +21,31 @@
   font-size: clamp(1.1rem, 2vw, 1.5rem);
 }
 
+/* Le titre, l'intro et la source apparaissent quand la section entre dans l'écran
+   (la classe "est-visible" est ajoutée par l'IntersectionObserver dans ch-06.js) */
+.ch6-titre,
+.ch6-intro,
+.ch6-source {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.ch6-intro { transition-delay: 0.15s; }
+.ch6-source { transition-delay: 0.3s; }
+
+.est-visible .ch6-titre,
+.est-visible .ch6-intro,
+.est-visible .ch6-source {
+  opacity: 1;
+  transform: none;
+}
+
 .ch6-chiffres {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 2rem;
-  margin-top: 2rem;
+  margin-top: 1rem;
 }
 
 /* Même style que les boîtes du chapitre 2 */
@@ -40,7 +58,10 @@
   background: linear-gradient(rgba(28, 25, 19, 0.95), rgba(14, 12, 9, 0.97));
   border: 1px solid #8f7f58;
   border-radius: 6px;
-
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.8),
+    0 20px 50px rgba(0, 0, 0, 0.7),
+    inset 0 0 60px rgba(0, 0, 0, 0.6);
 }
 
 .ch6-nombre {
@@ -48,7 +69,6 @@
   font-size: clamp(3.5rem, 8vw, 5.5rem);
   line-height: 1;
   color: #e9e0a4;
-
 }
 
 .ch6-etiquette {
@@ -80,10 +100,23 @@
   background: #e9e0a4;
 }
 
-.ch6-note {
+/* D'où viennent les chiffres (écrit par le JS) */
+.ch6-source {
+  max-width: 640px;
   margin: 0;
   font-family: "Cinzel", serif;
-  font-size: 0.9rem;
-  letter-spacing: 0.1em;
-  color: #8f7f58;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  color: #b9a97a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ch6-titre,
+  .ch6-intro,
+  .ch6-source {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
