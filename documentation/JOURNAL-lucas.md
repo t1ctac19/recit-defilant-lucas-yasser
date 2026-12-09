@@ -39,6 +39,7 @@ Ma prochaine étape est de travailler sur la séparation des tâches avec mon é
 ### 5. Si j'ai utilisé l'IA comme source pour un média…
 on a utilisé l'ia pour faire des d'images
 
+## 2e Entrée
 
 ### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 j'ai fais une partie du html, une grande partie de mon chapitre 5 et quelque animation
@@ -50,5 +51,37 @@ j'ai appris a mieux utilisé gsap
 terminer le html et peut être le css pour simplifier l'étape d'animation 
 ### 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 j'ai fais les trois boss de elden ring et je leur ai appliqué un style avec l'ia et une autre image qu'on avait, j'ai été impressionné par la simplicité et la précision de l'image qu'on m'a créer, c'était la première fois que j'utilisais claude et je pense l'utiliser plus souvent pour les images
+
+
+## 3e Entrée
+
+### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+j'ai fais mes animations pour chaque chapitre
+### 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+les paralaxes ne fonctionnait pas au début 
+### 3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+comment faire du gsap
+### 4. Quelle est ma prochaine étape concrète?
+faire le json et la navigation
+### 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+j'ai fait des image pour le chapitre 3 
+
+## 4e Entrée
+
+### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+j'ai fais mes animation, une partie du json et la navigation
+### 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+le json était assez compliqué j'ai eu de la difficulté a comprendre
+### 3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+a faire la navigation (js)
+### 4. Quelle est ma prochaine étape concrète?
+mettre en responsive
+### 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+j'ai fait une image pour le chapitre 7 (le sans-éclat sur le trone)
+
+
+
+
+
 
 
