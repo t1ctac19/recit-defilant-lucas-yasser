@@ -1,10 +1,27 @@
+/* =====================================================================
+   CHAPITRE 7 : LE TRÔNE
+   Les animations sont dans js/chapitres/ch-07.js.
+   Ici : les couleurs, les tailles et les positions.
+   Tout en bas : les ajustements pour téléphone.
+
+   La scène est faite de COUCHES empilées (z-index : plus grand = plus devant) :
+     0  le château (fond)
+     1  les bords sombres
+     2  l'Arbre-Monde
+     3  les braises
+     4  le trône avec le héros
+     6  le titre et le panneau de texte
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. LA SECTION (elle fait exactement la hauteur de l'écran, car elle est épinglée)
+   --------------------------------------------------------------------- */
 #chapitre7 {
-  /* ===== Réglages de la scène : change ces 4 valeurs ===== */
+  /* Les 4 valeurs à changer pour déplacer ou agrandir les éléments de la scène */
   --arbre-hauteur: 60vh;  /* taille de l'arbre */
   --arbre-haut: 5rem;     /* distance entre le haut de l'écran et l'arbre */
   --trone-hauteur: 68vh;  /* taille du trône avec le héros */
   --trone-bas: 8.5rem;    /* espace sous le trône (pour le panneau de texte) */
-  /* ======================================================= */
 
   position: relative;
   height: 100vh;
@@ -12,9 +29,9 @@
   background: #0d130d;
 }
 
-/* ----- Les couches, de l'arrière vers l'avant ----- */
-
-/* 1. Le château en fond, assombri */
+/* ---------------------------------------------------------------------
+   2. COUCHE 0 : LE CHÂTEAU EN FOND (assombri)
+   --------------------------------------------------------------------- */
 .ch7-chateau {
   position: absolute;
   inset: 0;
@@ -22,10 +39,10 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.45) saturate(0.7);
+  filter: brightness(0.45) saturate(0.7);   /* le JS change ce filtre pendant l'animation */
 }
 
-/* Bords sombres, pour que le centre ressorte */
+/* COUCHE 1 : bords sombres, pour que le centre ressorte */
 #chapitre7::before {
   content: "";
   position: absolute;
@@ -34,7 +51,9 @@
   background: radial-gradient(ellipse at center, rgba(13, 19, 13, 0.05) 30%, rgba(13, 19, 13, 0.8) 100%);
 }
 
-/* 2. L'Arbre-Monde (gris au départ, le JS le colore) */
+/* ---------------------------------------------------------------------
+   3. COUCHE 2 : L'ARBRE-MONDE (gris au départ, le JS le colore)
+   --------------------------------------------------------------------- */
 .ch7-arbre-zone {
   position: absolute;
   inset: 0;
@@ -43,17 +62,19 @@
   justify-content: center;
   align-items: flex-start;
   padding-top: var(--arbre-haut);
-  pointer-events: none;
+  pointer-events: none;           /* on peut cliquer à travers */
 }
 
 .ch7-arbre {
   height: var(--arbre-hauteur);
   width: auto;
   max-width: 90%;
-  filter: grayscale(1) brightness(0.6);
+  filter: grayscale(1) brightness(0.6);   /* gris et sombre au départ */
 }
 
-/* 3. Les braises (apparaissent à l'arrivée du trône) */
+/* ---------------------------------------------------------------------
+   4. COUCHE 3 : LES BRAISES (invisibles jusqu'à l'arrivée du trône)
+   --------------------------------------------------------------------- */
 .ch7-braises {
   position: absolute;
   inset: 0;
@@ -63,6 +84,7 @@
   opacity: 0;
 }
 
+/* Une braise (créée par le JS) : un petit rond doré */
 .ch7-braise {
   position: absolute;
   bottom: -10px;
@@ -70,14 +92,16 @@
   background: radial-gradient(circle, #fff6c0 0%, #e9b84a 45%, transparent 70%);
 }
 
-/* 4. Le trône avec le héros (glisse dans la scène) */
+/* ---------------------------------------------------------------------
+   5. COUCHE 4 : LE TRÔNE AVEC LE HÉROS (glisse dans la scène)
+   --------------------------------------------------------------------- */
 .ch7-trone-zone {
   position: absolute;
   inset: 0;
   z-index: 4;
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items: flex-end;          /* le trône est posé en bas */
   padding-bottom: var(--trone-bas);
   pointer-events: none;
 }
@@ -89,8 +113,9 @@
   object-fit: contain;
 }
 
-/* ----- Titre ----- */
-
+/* ---------------------------------------------------------------------
+   6. LE TITRE
+   --------------------------------------------------------------------- */
 .ch7-titre {
   position: absolute;
   top: 1.5rem;
@@ -104,13 +129,14 @@
   text-transform: uppercase;
 }
 
-/* ----- Panneau de texte (même style que le chapitre 4) ----- */
-
+/* ---------------------------------------------------------------------
+   7. LE PANNEAU DE TEXTE (même style que le chapitre 4)
+   --------------------------------------------------------------------- */
 .ch7-textes {
   position: absolute;
   left: 50%;
   bottom: 1.25rem;
-  transform: translateX(-50%);
+  transform: translateX(-50%);    /* centre le panneau */
   z-index: 6;
   width: min(92vw, 680px);
   height: 6rem;
@@ -121,6 +147,7 @@
     inset 0 0 40px rgba(0, 0, 0, 0.6);
 }
 
+/* Les 3 textes sont empilés au même endroit (un seul est visible, le JS gère l'opacité) */
 .ch7-texte {
   position: absolute;
   inset: 0.9rem 1.25rem;
@@ -139,10 +166,24 @@
   color: #e6dfc8;
 }
 
-/* ----- Petit écran ----- */
+/* ---------------------------------------------------------------------
+   8. TÉLÉPHONE (écrans de 700 px et moins)
+   --------------------------------------------------------------------- */
 @media (max-width: 700px) {
+  /* "svh" = hauteur de l'écran visible (sous la barre d'adresse). On met vh d'abord pour les vieux navigateurs. */
   #chapitre7 {
-    --arbre-hauteur: 38vh;
-    --trone-hauteur: 52vh;
+    height: 100vh;
+    height: 100svh;
+    --arbre-hauteur: 36vh;
+    --trone-hauteur: 50vh;
+    --trone-bas: 9rem;
+  }
+
+  /* Panneau de texte plus haut pour que les 3 lignes tiennent */
+  .ch7-textes {
+    height: 7rem;
+  }
+  .ch7-texte p {
+    font-size: 1rem;
   }
 }
