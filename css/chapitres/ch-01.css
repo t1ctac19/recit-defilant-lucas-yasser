@@ -1,3 +1,4 @@
+
 .parallax_ch1 {
   position: relative;
   width: 100%;
@@ -140,3 +141,12 @@
 .premier-plan {
   animation-name: premier-plan;
 }
+
+
+/* @media (max-width: 800px) {
+  .contact-panel {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    min-height: auto;
+  }
+} */
