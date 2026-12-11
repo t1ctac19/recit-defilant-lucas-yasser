@@ -21,6 +21,10 @@ gsap.registerPlugin(
   TextPlugin
 );
 
+// Sur téléphone, la barre d'adresse qui apparaît et disparaît ne doit pas
+// tout recalculer en plein défilement (ça causait des sauts)
+ScrollTrigger.config({ ignoreMobileResize: true });
+
 // Exportation de la librairie GSAP pour qu'elle puisse être utilisée dans les autres fichiers JavaScript
 export {
   gsap,
@@ -90,18 +94,6 @@ window.addEventListener("DOMContentLoaded", async () => {
 
   window.nav = createNavigation(chaptersArr);
   window.progression = createProgression();
-
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  ScrollTrigger.getAll().forEach((st) => {
-    const anim = st.animation;
-    st.kill(true, true); // retire le pin, garde l'animation
-    if (anim) anim.progress(1); // l'animation saute à sa fin
-  });
-  // Les animations sans ScrollTrigger (ex. une boucle)
-  gsap.globalTimeline.getChildren().forEach((t) => {
-    t.progress(1).pause();
-  });
-}
 });
 
 // Charge la liste des projets depuis le fichier JSON
@@ -109,5 +101,3 @@ async function loadProjects() {
   const response = await fetch("js/data.json");
   return response.json();
 }
-
-
