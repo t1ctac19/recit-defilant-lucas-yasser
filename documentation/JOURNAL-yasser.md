@@ -1,4 +1,4 @@
-## 1er Entrée
+## Questions bloc 1
 
 ### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai créé et modifié le cahier des charges. J'ai aussi créé le storyboard, mais je n'ai pas encore mis le contenu à l'intérieur : pour l'instant, je n'ai écrit que la description de chaque case, et les croquis restent à faire.
@@ -38,7 +38,7 @@ Je n'ai pas utilisé l'IA pour produire de média.
 
 **Brainstorm** : [[lien](https://www.figma.com/board/A502H3KoZy0xZH7dhs0h3g/Untitled?node-id=0-1&p=f&t=LZ50chTnVDOTuyO0-0)]
 
-## 2eme Entrée
+## Questions bloc 2
 
 ### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc?
 j'ai creé tous mes medias et j'ai commencer chapitre 2
@@ -55,7 +55,7 @@ Ma prochaine étape est de terminer les quatre chapitres qu'il me reste.
 ### 5. Si j'ai utilisé l'IA comme source pour un média…
 Je n'ai pas utilisé l'IA pour produire de média.
 
-## 3eme Entrée
+## Questions bloc 3
 
 ### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc?
 J'ai terminé l'animation du chapitre 2-4-6 (HTML, CSS et JavaScript). Chaque paragraphe est dans sa propre boîte, et le fond défile plus lentement que les boîtes, ce qui donne un effet de profondeur. J'ai aussi fait le style de toute la page, avec les couleurs, les polices et le fond inspirés d'Elden Ring.
@@ -76,3 +76,18 @@ Ma prochaine étape est de terminer les quatre chapitres qu'il me reste.
 ### 5. Si j'ai utilisé l'IA comme source pour un média…
 Je n'ai pas utilisé l'IA pour produire de média.
 
+## Questions bloc 4
+### 1. Qu'est-ce que j'ai accompli depuis le dernier bloc?
+tous les animations sont finies dans mes chapitre il manque juste le mode mobile a terminer pour certain chapitre
+
+### 2. Quelle a été ma principale difficulté et comment je l'ai surmontée?
+essayer de comprendre le code des petits particules dans le dernier codes
+
+### 3. Qu'est-ce que j'ai appris que je ne savais pas avant?
+j'ai mieux appris comment utiliser java script en general grâce â ce projet
+
+### 4. Quelle est ma prochaine étape concrète?
+Ma prochaine étape est de terminer le mode mobile
+
+### 5. Si j'ai utilisé l'IA comme source pour un média…
+chat gpt pour modifier les images dans le dernier chapitre pour qu'ils aient la meme palette de couleur que les autres images

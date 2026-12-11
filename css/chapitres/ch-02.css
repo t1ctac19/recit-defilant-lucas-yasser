@@ -1,12 +1,24 @@
+/* =====================================================================
+   CHAPITRE 2 : LE BRIS
+   Les animations sont dans js/chapitres/ch-02.js.
+   Ici : les couleurs, les tailles et les positions.
+   Tout en bas : les ajustements pour téléphone.
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. LA SECTION
+   --------------------------------------------------------------------- */
 #chapitre2 {
   position: relative;
-  overflow-x: clip;
-  padding: 0 1.5rem 20vh;
+  overflow-x: clip;              /* coupe ce qui dépasse sur les côtés (pas de barre horizontale) */
+  padding: 0 1.5rem 20vh;        /* haut | côtés | bas */
   background: #141b14;
   color: #ece6c4;
 }
 
-/* ----- Le fond ----- */
+/* ---------------------------------------------------------------------
+   2. LE FOND (le paysage qui bouge lentement)
+   --------------------------------------------------------------------- */
 
 /* Cette couche est aussi haute que tout le chapitre */
 .ch2-fond-wrap {
@@ -21,7 +33,7 @@
   top: 0;
   width: 100%;
   height: 100vh;
-  overflow: hidden;
+  overflow: hidden;              /* cache la partie de l'image qui dépasse du cadre */
 }
 
 /* L'image est plus haute que l'écran pour pouvoir monter dans le cadre.
@@ -35,7 +47,7 @@
   object-fit: cover;
 }
 
-/* Bords sombres */
+/* Bords sombres sur le fond */
 .ch2-fond-cadre::after {
   content: "";
   position: absolute;
@@ -43,11 +55,12 @@
   background: radial-gradient(ellipse at center, rgba(20, 27, 20, 0.1) 0%, rgba(20, 27, 20, 0.7) 100%);
 }
 
-/* ----- Titre et logo ----- */
-
+/* ---------------------------------------------------------------------
+   3. LE LOGO ET LE TITRE
+   --------------------------------------------------------------------- */
 .ch2-entete {
   position: relative;
-  min-height: 100vh;
+  min-height: 100vh;             /* le titre occupe tout le premier écran */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -55,7 +68,7 @@
 }
 
 .ch2-logo {
-  height: clamp(3.5rem, 9vw, 7rem);
+  height: clamp(3.5rem, 9vw, 7rem);   /* clamp(minimum, idéal, maximum) : la taille s'adapte à l'écran */
   width: auto;
 }
 
@@ -66,32 +79,35 @@
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: #e9e0a4;
-
 }
 
-/* ----- Les cartes ----- */
+/* ---------------------------------------------------------------------
+   4. LES CARTES
+   --------------------------------------------------------------------- */
 
+/* Le conteneur des 3 cartes */
 .ch2-textes {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 30vh; /* espace entre les cartes */
+  gap: 30vh;                     /* espace entre les cartes : plus petit = cartes plus rapprochées */
 }
 
+/* Une carte */
 .ch2-carte {
   position: relative;
   width: min(94%, 1200px);
-  min-height: 50vh;
+  min-height: 50vh;              /* hauteur minimale de la carte */
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-/* La boîte : panneau sombre style Elden Ring */
+/* La boîte (le panneau sombre derrière le texte) */
 .ch2-carte-fond {
   position: absolute;
-  inset: 0;
+  inset: 0;                      /* elle prend toute la taille de la carte */
   background: linear-gradient(rgba(28, 25, 19, 0.95), rgba(14, 12, 9, 0.97));
   border: 1px solid #8f7f58;
   border-radius: 6px;
@@ -110,7 +126,7 @@
   border-radius: 3px;
 }
 
-/* Petit ornement doré au centre du haut */
+/* Petit losange doré au centre du haut de la boîte */
 .ch2-carte-fond::after {
   content: "◆";
   position: absolute;
@@ -121,7 +137,6 @@
   font-size: 0.9rem;
 }
 
-/* Le texte, par-dessus la boîte */
 /* Le texte, par-dessus la boîte */
 .ch2-paragraphe {
   position: relative;
@@ -134,26 +149,56 @@
   font-size: clamp(1.2rem, 2.3vw, 1.9rem);
   letter-spacing: 0.03em;
   line-height: 1.7;
-  color: #e6dfc8; /* blanc cassé, comme le texte du jeu */
+  color: #e6dfc8;
 }
 
-/* Petit numéro doré au-dessus du texte */
+/* Petit numéro doré (I, II, III) au-dessus du texte */
 .ch2-paragraphe::before {
   display: block;
   margin-bottom: 1.25rem;
   font-size: 1rem;
   letter-spacing: 0.4em;
-  color: #b99a4a; /* or un peu plus discret */
+  color: #b99a4a;
 }
 .ch2-carte:nth-child(1) .ch2-paragraphe::before { content: "I"; }
 .ch2-carte:nth-child(2) .ch2-paragraphe::before { content: "II"; }
 .ch2-carte:nth-child(3) .ch2-paragraphe::before { content: "III"; }
-/* ----- Braises (animation toujours active) ----- */
 
-
-/* Sur petit écran */
+/* ---------------------------------------------------------------------
+   5. TÉLÉPHONE (écrans de 700 px et moins)
+   --------------------------------------------------------------------- */
 @media (max-width: 700px) {
-  .ch2-carte {
+  #chapitre2 {
+    padding-bottom: 12vh;
+  }
+
+  /* Le logo et le titre passent sur deux lignes si besoin */
+  .ch2-entete {
+    flex-wrap: wrap;
     min-height: 80vh;
+    gap: 0.75rem;
+    text-align: center;
+  }
+  .ch2-logo {
+    height: 3rem;
+  }
+  .ch2-titre {
+    font-size: clamp(2.2rem, 12vw, 3.5rem);
+    letter-spacing: 0.08em;
+  }
+
+  /* Les cartes épousent leur texte (avant, elles faisaient 80 % de l'écran : beaucoup de vide) */
+  .ch2-textes {
+    gap: 14vh;
+  }
+  .ch2-carte {
+    width: 92%;
+    min-height: 0;
+    padding: 2.75rem 0.5rem;
+  }
+  .ch2-paragraphe {
+    font-size: clamp(1.05rem, 4.6vw, 1.4rem);
+    line-height: 1.6;
+    padding: 0.25rem 0.5rem;
   }
 }
