@@ -81,7 +81,13 @@ j'ai fait une image pour le chapitre 7 (le sans-éclat sur le trone)
 
 
 
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
 
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : [https://github.com/...](https://github.com/Cachton/recit-defilant-mateo-walid)
+- Récit testé (Site web live du récit de l'autre équipe) : [https://....github.io/...](https://cachton.github.io/recit-defilant-mateo-walid/
+L'histoire de Nintendo
+ )
+- Mon rapport de tests croisés : (le lien de l'issue « Rapport de tests : Prénom »)
 
 
 
