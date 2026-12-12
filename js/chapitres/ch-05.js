@@ -60,5 +60,6 @@ export function createMedia(chapitre) {
     <div class="ch5-illustration">${boss}</div>
     <div class="ch5-textes"></div>`;
 }
+
 // Tu peux ajouter les autres plugins au besoin
 gsap.registerPlugin(ScrollTrigger);

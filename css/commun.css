@@ -25,6 +25,24 @@
   font-weight: 700;
   color: var(--or-fonce);
 }
+
+.chapitres-nav {
+  left: -20px;
+  transition: left 0.4s ease;
+}
+
+.chapitres-nav .nav-titre {
+  display: none;
+}
+
+.chapitres-nav:hover {
+  left: 2rem;
+}
+
+.chapitres-nav:hover .nav-titre {
+  display: inline;
+}
+
 /* ----- Barre de progression de la page ----- */
 #barre-progression {
   position: fixed;
