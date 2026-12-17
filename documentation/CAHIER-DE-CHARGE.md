@@ -72,7 +72,7 @@ On garde les propriétés de base (id, titre, texte, medias) parce qu'elles suff
 - **Genre de données souhaitées** : des statistiques d'une partie d'Elden Ring (boss vaincus, armes obtenues, armures obtenues)
 - **La forme imaginée** : 3 chiffres géants qui comptent de 0 jusqu'à leur valeur, chacun avec son étiquette
 - **Ce qu'elles racontent dans le récit** : les chiffres montrent le chemin parcouru par le Sans-éclat juste avant la fin. Plus ils sont grands, plus la prise du trône semble méritée.
-- **Pistes d'API, si vous en avez trouvé** : 
+- **Pistes d'API, si vous en avez trouvé** : https://docs.eldenring.fanapis.com/docs
 ## 7. L'inventaire des médias
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
