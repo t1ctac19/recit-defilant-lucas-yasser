@@ -110,7 +110,7 @@ Médias animables choisis :
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
 | La dataviz et l'appel à l'API | chapitre 6 | ch-06.js 37 | Yasser |
-| L'extension GSAP | ch2,3,4,5,6,7 | main.js 1 | Yasser |
+| L'extension GSAP | tous sauf ch1 | main.js 1 | Yasser |
 | Le moment surprenant | chapitre 5 | ch-05.js | Lucas |
 | Le navigateur de chapitres (Vue) | tous | navigation.js 1 | Lucas |
 | La barre de progression (Vue) | tous | progression.js 1 | Yasser |
