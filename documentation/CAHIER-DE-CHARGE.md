@@ -100,10 +100,10 @@ Médias animables choisis :
 
 | Semaine | [Prénom] | [Prénom] |
 |---|---|---|
-| 23 oct. | | |
-| 28 oct. | | |
-| 4 nov. | | |
-| 11 nov. | | |
+| 23 oct. | Yasser| Lucas|
+| 28 oct. |Yasser |Lucas |
+| 4 nov. | Yasser|Lucas |
+| 11 nov. | Yasser|Lucas |
 
 ## 10. Où trouver quoi
 
