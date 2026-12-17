@@ -43,13 +43,14 @@ export function animate(section, chapter) {
   // control + é pour décommenter/commenter
 }
 export function createMedia(chapitre) {
-  // Un bloc pour chaque boss du JSON
   const boss = chapitre.boss
     .map(
       (mechant) => `
       <div id="${mechant.id}">
-        <p class="ch5-illustration-titre">${mechant.nom}</p>
-        <img src="${mechant.image}" alt="${mechant.nom}" class="ch5-image-front" />
+        <div class="ch5-image-boite">
+          <p class="ch5-illustration-titre">${mechant.nom}</p>
+          <img src="${mechant.image}" alt="${mechant.nom}" class="ch5-image-front" />
+        </div>
         <p class="ch5-paragraphe">${mechant.texte}</p>
       </div>`
     )
