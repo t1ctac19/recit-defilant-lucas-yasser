@@ -114,7 +114,6 @@ Médias animables choisis :
 | Le moment surprenant | chapitre 5 | ch-05.js | Lucas |
 | Le navigateur de chapitres (Vue) | tous | navigation.js 1 | Lucas |
 | La barre de progression (Vue) | tous | progression.js 1 | Yasser |
-| Le panneau de l'équipe (Vue, équipe de 3) | | | |
 | Le média animable de chacun | tout sauf 6 | dans le js des chapitres dans la partie html | Lucas Yasser |
 | Le mouvement réduit | tous sauf ch1 | en bas des chapitres dans js | Yasser Lucas |
 
