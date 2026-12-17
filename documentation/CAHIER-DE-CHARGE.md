@@ -105,7 +105,20 @@ Médias animables choisis :
 | 4 nov. | | |
 | 11 nov. | | |
 
-## 10. Les risques et le plan B
+## 10. Où trouver quoi
+
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | chapitre 6 | ch-06.js 37 | Yasser |
+| L'extension GSAP | ch2,3,4,5,6,7 | main.js 1 | Yasser |
+| Le moment surprenant | chapitre 5 | ch-05.js | Lucas |
+| Le navigateur de chapitres (Vue) | tous | navigation.js 1 | Lucas |
+| La barre de progression (Vue) | tous | progression.js 1 | Yasser |
+| Le panneau de l'équipe (Vue, équipe de 3) | | | |
+| Le média animable de chacun | tout sauf 6 | dans le js des chapitres dans la partie html | Lucas Yasser |
+| Le mouvement réduit | tous sauf ch1 | en bas des chapitres dans js | Yasser Lucas |
+
+## 11. Les risques et le plan B
 
 - **Pas d'API pour les statistiques d'Elden Ring.** Plan B : afficher des totaux du jeu (boss, armes, armures) ou utiliser une autre API qui garde l'idée de chiffres qui comptent.
 - **L'animation du SVG du chapitre 7 prend trop de temps.** Plan B : on anime seulement la couleur (gris vers doré) et on fait apparaître le trône d'un coup.
